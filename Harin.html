@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-yQdWGIr9MPpRaxCoRTA7JBoj93GhWeZ4esLuqxrF+7U='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data: https://tts-translate.kakao.com; connect-src https://api.github.com https://texttospeech.googleapis.com https://api.openai.com https://*.tts.speech.microsoft.com https://api.elevenlabs.io; font-src 'self'; object-src 'none'; child-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'; manifest-src 'none'; upgrade-insecure-requests" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Ay/vWIHib5DOYHNHhVe/sr83N04qJQnyTvopf/+LuVc='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data: https://tts-translate.kakao.com; connect-src https://api.github.com https://texttospeech.googleapis.com https://api.openai.com https://*.tts.speech.microsoft.com https://api.elevenlabs.io; font-src 'self'; object-src 'none'; child-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'; manifest-src 'none'; upgrade-insecure-requests" />
   <meta name="description" content="Harin (하린 · 夏凜) — Complete TOPIK I (1급–2급) Korean Mastery Studio with 22-Milestone Study Path, Smart SRS, Hangul, Batchim, 383 Hanja Word Roots, 177 Grammar patterns, 1,762 official TOPIK I Vocabulary flashcards with Korean Conjugation Studio, 70 Reading passages (including Ordering, Insertion &amp; Blanks), 80 Listening scenarios, and a 6-Mode Official TOPIK I Mock Exam Center." />
   <title>Harin (하린 · 夏凜) — TOPIK I (1급–2급) Korean Studio</title>
   <style>
@@ -3092,6 +3092,26 @@ button {
   line-height: 1;
   flex-shrink: 0;
 }
+.sister-link-btn.is-math {
+  border-color: #1E5AA8;
+}
+.sister-link-btn.is-math:hover {
+  background: rgba(30, 90, 168, 0.12);
+  border-color: #14407A;
+  box-shadow: 0 4px 12px rgba(30, 90, 168, 0.12);
+}
+.sister-link-btn.is-math .sister-link-ico {
+  color: #1E5AA8;
+}
+.sister-link-btn.is-math .sister-seal {
+  background: #1E5AA8;
+}
+[data-theme="dark"] .sister-link-btn.is-math {
+  border-color: #5EA8FF;
+}
+[data-theme="dark"] .sister-link-btn.is-math .sister-link-ico {
+  color: #5EA8FF;
+}
 .footer-sister-link {
   display: inline-flex;
   align-items: center;
@@ -3106,6 +3126,14 @@ button {
 [data-theme="dark"] .footer-sister-link {
   color: #F47280;
   border-bottom-color: #F47280;
+}
+.footer-sister-link.is-math {
+  color: #1E5AA8;
+  border-bottom-color: #1E5AA8;
+}
+[data-theme="dark"] .footer-sister-link.is-math {
+  color: #5EA8FF;
+  border-bottom-color: #5EA8FF;
 }
 .footer-sister-link:hover {
   opacity: 0.82;
@@ -3168,7 +3196,7 @@ button {
         <div class="dojang-seal" aria-hidden="true">린</div>
         <div>
           <h1 class="brand-title">Harin <span class="brand-kr">하린 &middot; 夏凜</span></h1>
-          <p class="brand-sub"><span class="brand-tagline">TOPIK I (1급 &amp; 2급) Korean Studio</span><span class="brand-dot" aria-hidden="true"> &bull; </span><span class="brand-credit">Sister to Haruka &bull; Created by Engr. Von Madjos</span></p>
+          <p class="brand-sub"><span class="brand-tagline">TOPIK I (1급 &amp; 2급) Korean Studio</span><span class="brand-dot" aria-hidden="true"> &bull; </span><span class="brand-credit">Sister to Haruka &amp; Math &bull; Created by Engr. Von Madjos</span></p>
         </div>
       </div>
 
@@ -3206,6 +3234,12 @@ button {
           <svg class="ico sister-link-ico" aria-hidden="true"><use href="#i-link"/></svg>
           <span class="sister-seal" aria-hidden="true">春</span>
           <span class="sister-link-name">Haruka</span>
+        </a>
+
+        <a id="sister-math-btn" class="sister-link-btn is-math" href="https://vonmad.github.io/mental-math/" rel="noopener noreferrer" title="Linked Sister Studio: Open Mental Math (±×÷) — Arithmetic Speed & Mastery Studio" aria-label="Switch to linked sister app Mental Math (Arithmetic Studio)">
+          <svg class="ico sister-link-ico" aria-hidden="true"><use href="#i-link"/></svg>
+          <span class="sister-seal" aria-hidden="true">&plusmn;</span>
+          <span class="sister-link-name">Math</span>
         </a>
 
         <button id="download-html-btn" type="button" class="icon-btn" title="Download standalone Harin.html file" aria-label="Download Harin.html">
@@ -4416,7 +4450,7 @@ button {
   </div>
 
   <footer class="app-footer">
-    Harin <span class="font-kr">하린 &middot; 夏凜</span> &bull; TOPIK I (1급 &amp; 2급) Korean Studio &bull; <a class="footer-sister-link" href="https://vonmad.github.io/Haruka/" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg><span>Linked to Haruka (春香 &middot; JLPT)</span></a> &bull; Created by <strong>Engr. Von Madjos</strong>
+    Harin <span class="font-kr">하린 &middot; 夏凜</span> &bull; TOPIK I (1급 &amp; 2급) Korean Studio &bull; <a class="footer-sister-link" href="https://vonmad.github.io/Haruka/" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg><span>Linked to Haruka (春香 &middot; JLPT)</span></a> &bull; <a class="footer-sister-link is-math" href="https://vonmad.github.io/mental-math/" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg><span>Linked to Mental Math (&plusmn;&times;&divide;)</span></a> &bull; Created by <strong>Engr. Von Madjos</strong>
   </footer>
 
   <!-- Shared Korean Calligraphy Writing Pad -->
@@ -16957,6 +16991,10 @@ button {
       });
 
       document.getElementById('sister-link-btn')?.addEventListener('click', () => {
+        SoundFX.playAction();
+      });
+
+      document.getElementById('sister-math-btn')?.addEventListener('click', () => {
         SoundFX.playAction();
       });
 
