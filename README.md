@@ -1,6 +1,6 @@
 # Harin (하린 · 夏凜) — TOPIK I (1급–2급) Korean Studio
 
-**Harin (하린)** is the Korean TOPIK I sister platform to [Haruka](https://github.com/VonMAd/Haruka) — built as a 100% self-contained, single-file, zero-CDN web application with a unique **Goryeo Cheongja (Celadon Porcelain) & Dalbit Hanok (Moonlight Lacquer)** visual design, engineered to cover the complete official NIIED TOPIK I (1급 & 2급) syllabus.
+**Harin (하린)** is the Korean TOPIK I sister platform to [Haruka](https://github.com/VonMAd/Haruka) and [Mental Math](https://github.com/VonMAd/mental-math) — built as a 100% self-contained, single-file, zero-CDN web application with a unique **Goryeo Cheongja (Celadon Porcelain) & Dalbit Hanok (Moonlight Lacquer)** visual design, engineered to cover the complete official NIIED TOPIK I (1급 & 2급) syllabus.
 
 ## Live Studio
 - **GitHub Pages:** https://vonmad.github.io/Harin/
